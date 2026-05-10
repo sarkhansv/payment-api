@@ -1,2 +1,11 @@
-# payment-api
-Payment processing REST API (learning project)
+# Payment API
+
+Learning project - Payment Processing REST API
+
+## Tech Stack
+- C# / ASP.NET Core
+- PostgreSQL
+- Docker
+
+## Author
+Sarkhan - Payment Processing Developer
