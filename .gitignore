@@ -427,3 +427,9 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Payment API specific
+*.log
+*.bak
+appsettings.local.json
+secrets/
